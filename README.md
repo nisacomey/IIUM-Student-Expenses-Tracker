@@ -1,5 +1,5 @@
 
-# SportCourtHub
+# IIUM-Student-Expenses-Tracker
 ## Campus Sports Court and Equipment Booking System
 
 ### 1. Group Members
@@ -12,45 +12,73 @@
 
 ### 2. Introduction
 
-Sports and recreational activities play an important role in promoting a healthy and active lifestyle among university students. At International Islamic University Malaysia (IIUM), students participate in various sports activities, such as badminton, swimming, archery, volley ball and futsal. However, managing sports court reservations can be challenging when students have to check court availability and arrange bookings manually.
+Managing personal finances is an important skill for university students, especially 
+when they need to balance their daily expenses with their limited financial resources. 
+At the International Islamic University Malaysia (IIUM), students have various daily 
+expenses, including food, transportation, educational materials, and personal needs. 
+However, keeping track of these expenses can be challenging when students do not have a 
+systematic way to record and monitor their spending.
 
-A web-based sports court and equipment booking system called SportCourtHub is suggested as a solution to this problem, especially for IIUM students. The Laravel framework will be used in the development of the system, which will give students an easy way to see the sporting facilities that are available, verify booking information, and make online bookings.
+To address this issue, Student Personal Expense Tracker is proposed as a web-based 
+application specifically designed for IIUM students. The system will be developed using
+the Laravel framework and will provide a convenient platform for students to record, 
+manage, and categorise their daily expenses.
 
-In addition, SportCourtHub will allow administrators to manage sports courts, equipment, and student bookings efficiently. Through this system, the booking process can become more organised, accessible, and convenient for the IIUM community.
+In addition, the system will allow students to view their expense records and monthly 
+expense summaries. Through this application, students can monitor their spending 
+habits, manage their personal finances more effectively, and develop better financial 
+management practices.
+
 
 ### 3. Problem Statement
 
-Currently, managing sports court reservations can be challenging for university students, especially when information about court availability is not easily accessible. Students may need to contact the relevant person or check manually to find out whether a sports court is available.
+Due to a variety of everyday costs, including food, transportation, educational 
+supplies, and personal necessities, university students sometimes struggle to manage
+their own budget. Students may find it challenging to comprehend their spending habits 
+and successfully manage their finances without accurate expense tracking.
 
-There are several problems that SportCourtHub aims to address:
+The following are the main problems that this project aims to address:
 
-1. Difficulty Checking Court Availability
+1. Difficulty in Recording Daily Expenses
 
-Students may face difficulties in checking available sports courts and time slots before making a reservation. This can make the booking process less convenient and time-consuming.
+Students may find it difficult to keep track of their daily spending when expenses are 
+recorded manually or not recorded consistently.
 
-2. Manual Booking Process
+2. Lack of Proper Expense Categorisation
 
-A manual booking process may require students to communicate with administrators to arrange their reservations. This can cause delays and make the booking process less efficient.
+Without a systematic method of categorising expenses, students may struggle to identify
+how much money they spend on different needs, such as food, transportation, and
+education.
 
-3. Difficulty Managing Booking Records
+3. Difficulty Monitoring Monthly Spending
 
-Without a centralised booking system, managing student reservations, updating booking details, and tracking booking status may become challenging for administrators.
+Students may find it challenging to calculate and monitor their total monthly expenses 
+without an organised record of their spending activities.
 
-Consequently, it is suggested that SportCourtHub offer a centralized web platform that facilitates sports court reservations and aids administrators in more effectively managing booking data.
+Therefore, the Student Personal Expense Tracker is proposed to provide a centralised 
+platform that allows IIUM students to record, categorise, and monitor their personal 
+expenses more systematically.
+
 
 ### 4. Project Objectives
 
-The objectives of developing SportCourtHub are:
+The objectives of developing Student Personal Expense Tracker are:
 
-1. To develop a web-based sports court and equipment booking system using the Laravel framework specifically for IIUM students.
+1. To develop a web-based Personal Expense Tracker specifically for IIUM students using
+the Laravel framework.
 
-2. To provide information about available sports courts, equipment, and time slots easily accessible to students.
+3. To provide a platform for students to record and manage their daily expenses
+systematically.
 
-3. To enable students to make, view, update, and cancel their sports court and equipment reservations online.
+4. To enable students to create, view, update, and delete their personal expense
+records.
 
-4. To give administrators a productive platform for handling student reservations, equipment details, and sports court information.
+5. To organise student expenses into different categories, such as food,
+transportation, education, and personal needs.
 
-5. To improve the overall booking process by providing a more organised, convenient, and accessible reservation system for the IIUM community.
+7. To provide monthly expense summaries to help students monitor their spending habits
+and improve their personal financial management.
+
 
 ### 5. Features and Functionalities
 SportCourtHub provides essential features based on CRUD (Create, Read, Update, Delete) operations and user authentication[cite: 1, 2]:
@@ -92,6 +120,17 @@ The sequence diagram below illustrate how an IIUM student interacts with SportCo
 4. **My Bookings Management Page**
    Displays existing bookings with options to edit or cancel a reservation.
    ![My Bookings Mock-up](4-my-bookings.png)
+
    
 ### 10. Conclusion
-SportCourtHub aims to provide a convenient and Shariah-compliant solution to sports court and equipment booking challenges at IIUM. By using the Laravel Model-View-Controller architecture, user authentication, and CRUD operations, the system will allow students to manage their reservations more easily while helping administrators manage sports facilities efficiently. Overall, this project aims to create a more organised, accessible, and user-friendly booking experience for the IIUM community.
+
+In conclusion, the Student Personal Expense Tracker is proposed to help IIUM students 
+manage their personal finances more effectively. The system will provide a convenient
+platform for recording, organising, and monitoring daily expenses through different
+categories.
+
+By providing features such as expense management and monthly expense summaries, 
+students will be able to understand their spending habits and keep track of their
+financial activities. Overall, this project aims to encourage better financial 
+management practices among IIUM students through a simple and user-friendly web-based 
+application.
