@@ -69,16 +69,15 @@ The Entity Relationship Diagram (ERD) below shows the main database tables and r
 - **`users` to `budgets` (One-to-Many):** One student can set monthly budgets for tracking spending limits.
 - **`users` to `expenses` (One-to-Many):** One student can record many expenses, while each expense belongs to one student.
 - **`categories` to `expenses` (One-to-Many):** One category (such as food, transport, or education) can group many expense records.
-![Entity Relationship Diagram](expense-sequence-diagram.png)
+
 
 ### 7. Sequence Diagram
-The sequence diagram below illustrate how an IIUM student interacts with SportCourtHub when submitting a court booking through the Laravel Model-View-Controller (MVC) flow (Route -> Controller -> Model/Database -> Blade View).
-![Sequence Diagram](sequence-diagram.png)
+The sequence diagram below illustrates how an IIUM student interacts with **IIUM-Student-Expenses-Tracker** when submitting a new expense through the Laravel Model-View-Controller (MVC) flow (Route -> Controller -> Model/Database -> Blade View).
+![Sequence Diagram](expense-sequence-diagram.png)
 
 ### 8. References
 - Laravel. (2026). *Laravel documentation*. https://laravel.com/docs
 - Otwell, T. (2026). *Laravel: The PHP framework for web artisans*. https://laravel.com
-
 
 ### 9. Mock-up Design
 1. **Login Page**
