@@ -96,6 +96,25 @@ The sequence diagram below illustrates how an IIUM student interacts with **IIUM
    Displays recorded expenses in a table with options to edit or delete entries.
    ![My Expenses Mock-up](4-my-expenses.jpeg)
 
+### STAGE 2
+
+### Budget, Dashboard & Media Features
+
+1. **Monthly Budget Management (`BudgetController`)**
+   * Logged-in students can set and update their monthly allowance/budget securely.
+   * Each student's budget is linked to their own account (`user_id`), so personal financial records remain private.
+   * Uses `updateOrCreate` to prevent duplicate budget records for the same month.
+
+2. **Dashboard Summary & Analytics (`DashboardController`)**
+   * Displays three live summary cards for the current month:
+     * **Monthly Budget**
+     * **Total Spent** (calculated automatically from the student's recorded expenses)
+     * **Remaining Balance** (highlights in red if spending exceeds the budget)
+   * Includes an interactive **Chart.js bar chart** showing total spending grouped by category (Food & Drinks, Transport, Study Materials, Personal).
+
+3. **Media & Saving Tips Page (`/tips`)**
+   * Combines **text, graphics/images, and an embedded budgeting video** to help IIUM students build healthier spending habits.
+   * Features practical student saving tips (such as tracking small daily purchases immediately and applying the 50/30/20 budgeting rule).
 
 ### 10. Conclusion
 
